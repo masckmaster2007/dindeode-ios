@@ -536,6 +536,8 @@ extern NSString* g_commitHash;
 			return;
 		}
 		UIDocumentPickerViewController* picker = [[UIDocumentPickerViewController alloc] initForOpeningContentTypes:@[ [UTType typeWithFilenameExtension:@"ipa"] ] asCopy:YES];
+		picker.delegate = self;
+		[self presentViewController:picker animated:YES completion:nil];
 	}
 }
 
