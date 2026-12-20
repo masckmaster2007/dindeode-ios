@@ -1,3 +1,6 @@
+# DINDEGDPS NOTICE
+This is for DINDEGDPS ONLY! Ty SpeedyFriend for the help!
+
 # Geode iOS Launcher
 Manages installing and launching **Geometry Dash** with **Geode** for iOS.
 
